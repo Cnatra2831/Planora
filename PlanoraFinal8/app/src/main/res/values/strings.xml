@@ -1,0 +1,193 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Planora</string>
+    <string name="home">Home</string>
+    <string name="plans">Plans</string>
+    <string name="settings">Settings</string>
+    <string name="create_plan">Create plan</string>
+    <string name="edit_plan">Edit plan</string>
+    <string name="plan">Plan</string>
+    <string name="back">Back</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="active_plans">Active plans</string>
+    <string name="view_all">View all</string>
+    <string name="no_plans_yet">No plans yet</string>
+    <string name="create_first_plan">Create your first plan to get started.</string>
+    <string name="upcoming_deadlines">Upcoming deadlines</string>
+    <string name="nothing_upcoming">Nothing upcoming</string>
+    <string name="future_deadlines_message">Plans with future deadlines will appear here.</string>
+    <string name="todays_tasks">Today\'s tasks</string>
+    <string name="no_tasks_today">No tasks due today</string>
+    <string name="no_tasks_today_message">Enjoy the breathing room or plan your next step.</string>
+    <string name="no_matching_plans">No matching plans</string>
+    <string name="change_filters_message">Change the filters or create a new plan.</string>
+    <string name="type">Type</string>
+    <string name="status">Status</string>
+    <string name="priority">Priority</string>
+    <string name="all">All</string>
+    <string name="study">Study</string>
+    <string name="project">Project</string>
+    <string name="personal">Personal</string>
+    <string name="active">Active</string>
+    <string name="completed">Completed</string>
+    <string name="low">Low</string>
+    <string name="medium">Medium</string>
+    <string name="high">High</string>
+    <string name="sort_format">Sort: %1$s</string>
+    <string name="updated">Updated</string>
+    <string name="due_date">Due date</string>
+    <string name="title_sort">Title</string>
+    <string name="priority_sort">Priority</string>
+    <string name="plan_deleted">Plan deleted</string>
+    <string name="undo">Undo</string>
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="plan_type">Plan type</string>
+    <string name="start_date_format">Start: %1$s</string>
+    <string name="end_date_format">End: %1$s</string>
+    <string name="saving">Saving…</string>
+    <string name="save_plan">Save plan</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="title_required">Title is required</string>
+    <string name="end_before_start">End date cannot be before start date</string>
+    <string name="plan_not_found">Plan not found</string>
+    <string name="unable_load_plan">Unable to load plan</string>
+    <string name="unable_save_plan">Unable to save plan</string>
+    <string name="unable_load_dashboard">Unable to load dashboard</string>
+    <string name="unable_load_plans">Unable to load plans</string>
+    <string name="unable_update_task">Unable to update task</string>
+    <string name="no_description">No description</string>
+    <string name="progress_complete">%1$s%% complete</string>
+    <string name="checklist">Checklist</string>
+    <string name="new_task">New task</string>
+    <string name="add">Add</string>
+    <string name="no_checklist_items">No checklist items yet.</string>
+    <string name="due_format">Due %1$s</string>
+    <string name="study_topics">Study topics</string>
+    <string name="milestones">Milestones</string>
+    <string name="goals">Goals</string>
+    <string name="retry">Retry</string>
+    <string name="not_set">Not set</string>
+    <string name="language">Language</string>
+    <string name="english">English</string>
+    <string name="persian">Persian (فارسی)</string>
+    <string name="persian_digits">Persian digits</string>
+    <string name="persian_digits_description">Show numbers as ۰۱۲۳ instead of 0123 when Persian is active.</string>
+    <string name="create_plan_content_description">Create plan</string>
+    <string name="calendar_system">Calendar system</string>
+    <string name="gregorian_calendar">Gregorian</string>
+    <string name="jalali_calendar">Persian (Jalali)</string>
+    <string name="previous_month">Previous month</string>
+    <string name="next_month">Next month</string>
+    <string name="calendar">Calendar</string>
+    <string name="search">Search</string>
+    <string name="search_plans">Search title, description, or tags</string>
+    <string name="no_search_results">No matching plans</string>
+    <string name="tags">Tags</string>
+    <string name="tags_hint">Comma-separated, for example: exam, health</string>
+    <string name="due_on_selected_day">Due on selected day</string>
+    <string name="no_items_for_day">No plans or tasks are due on this day.</string>
+    <string name="task">Task</string>
+    <string name="unable_load_calendar">Unable to load calendar.</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_description">Remind me about plan and task deadlines</string>
+    <string name="remind_me_format">Remind me: %1$s</string>
+    <string name="at_due_time">At due time</string>
+    <string name="fifteen_minutes_before">15 minutes before</string>
+    <string name="one_hour_before">1 hour before</string>
+    <string name="one_day_before">1 day before</string>
+    <string name="three_days_before">3 days before</string>
+    <string-array name="weekdays_gregorian">
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thu</item>
+        <item>Fri</item>
+        <item>Sat</item>
+        <item>Sun</item>
+    </string-array>
+    <string-array name="weekdays_jalali">
+        <item>ش</item>
+        <item>ی</item>
+        <item>د</item>
+        <item>س</item>
+        <item>چ</item>
+        <item>پ</item>
+        <item>ج</item>
+    </string-array>
+    <string name="insights">Insights</string>
+    <string name="week">Week</string>
+    <string name="month">Month</string>
+    <string name="two_months">2 Months</string>
+    <string name="three_months">3 Months</string>
+    <string name="year">Year</string>
+    <string name="progress_insights">Progress &amp; Insights</string>
+    <string name="goal_definition">Recurring goal</string>
+    <string name="target_amount">Target amount</string>
+    <string name="unit_label">Unit (objects, sessions, pages…)</string>
+    <string name="daily">Daily</string>
+    <string name="weekly">Weekly</string>
+    <string name="monthly">Monthly</string>
+    <string name="save_goal">Save goal</string>
+    <string name="log_today">Log today</string>
+    <string name="actual_done">Completed amount</string>
+    <string name="save_log">Save log</string>
+    <string name="this_month">This month</string>
+    <string name="target_completion">%1$s%% of target</string>
+    <string name="met_days_summary">%1$s/%2$s days met target</string>
+    <string name="streak_summary">Current streak: %1$s · Longest: %2$s</string>
+    <string name="trend_up">↑ %1$s%% from previous period</string>
+    <string name="trend_down">↓ %1$s%% from previous period</string>
+    <string name="onboarding_language_title">Choose your language</string>
+    <string name="onboarding_language_body">You can change this later in Settings.</string>
+    <string name="onboarding_calendar_title">Choose your calendar</string>
+    <string name="onboarding_calendar_body">Dates remain safely stored in one canonical format.</string>
+    <string name="onboarding_theme_title">Choose your appearance</string>
+    <string name="onboarding_theme_body">Use the system setting or select a fixed theme.</string>
+    <string name="theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get started</string>
+    <string name="empty_plans_illustration">An empty planner illustration</string>
+    <string name="empty_logs_title">No progress logged yet</string>
+    <string name="empty_logs_message">Define a target and record today’s progress to start building insights.</string>
+    <string name="tools">Tools</string>
+    <string name="focus">Focus</string>
+    <string name="habits">Habits</string>
+    <string name="kanban">Kanban</string>
+    <string name="more_tools">More</string>
+    <string name="plan_id">Plan ID</string>
+    <string name="start_pomodoro">Start 25-minute focus</string>
+    <string name="stop">Stop</string>
+    <string name="exam_countdown_hint">Study plans can use the due date as an exam countdown. Completed focus sessions are stored locally.</string>
+    <string name="habit_title">Habit title</string>
+    <string name="add_habit">Add habit</string>
+    <string name="daily_streak_hint">Daily check-ins contribute to current and longest streaks.</string>
+    <string name="card_title">Card title</string>
+    <string name="long_press_to_move">Long-press to move to the next column</string>
+    <string name="backup_restore">Local backup and restore</string>
+    <string name="export_json">Export JSON</string>
+    <string name="import_json">Import JSON</string>
+    <string name="templates">Planning templates</string>
+    <string name="template_name">Template name</string>
+    <string name="save_template">Save template</string>
+    <string name="archive_plan">Archive selected plan</string>
+    <string name="phase8_more_description">Nested plans use parentPlanId; recurrence rules, tag filtering, Gantt timelines, holiday markers, app lock, theme palettes and accessibility preferences are implemented in the Phase 8 modules.</string>
+    <string name="widget_today_title">Today\'s Planora</string>
+    <string name="widget_refresh_hint">Open Planora to refresh today’s tasks and deadlines.</string>
+    <string name="appearance_accessibility">Appearance &amp; accessibility</string>
+    <string name="font_size">Font size</string>
+    <string name="high_contrast">High contrast</string>
+    <string name="high_contrast_description">Increase foreground contrast for easier reading.</string>
+    <string name="app_lock">App lock</string>
+    <string name="pin">PIN</string>
+    <string name="enable_lock">Enable lock</string>
+    <string name="disable_lock">Disable lock</string>
+    <string name="urgent">Urgent</string>
+    <string name="unable_load_insights">Unable to load insights.</string>
+</resources>

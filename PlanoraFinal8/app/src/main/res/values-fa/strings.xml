@@ -1,0 +1,193 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">پلنورا</string>
+    <string name="home">خانه</string>
+    <string name="plans">برنامه‌ها</string>
+    <string name="settings">تنظیمات</string>
+    <string name="create_plan">ایجاد برنامه</string>
+    <string name="edit_plan">ویرایش برنامه</string>
+    <string name="plan">برنامه</string>
+    <string name="back">بازگشت</string>
+    <string name="edit">ویرایش</string>
+    <string name="delete">حذف</string>
+    <string name="dashboard">داشبورد</string>
+    <string name="active_plans">برنامه‌های فعال</string>
+    <string name="view_all">مشاهده همه</string>
+    <string name="no_plans_yet">هنوز برنامه‌ای ندارید</string>
+    <string name="create_first_plan">برای شروع، نخستین برنامه خود را بسازید.</string>
+    <string name="upcoming_deadlines">موعدهای پیشِ رو</string>
+    <string name="nothing_upcoming">موعدی در پیش نیست</string>
+    <string name="future_deadlines_message">برنامه‌های دارای موعد آینده اینجا نمایش داده می‌شوند.</string>
+    <string name="todays_tasks">کارهای امروز</string>
+    <string name="no_tasks_today">کاری برای امروز ندارید</string>
+    <string name="no_tasks_today_message">از فرصت آزاد استفاده کنید یا گام بعدی را برنامه‌ریزی کنید.</string>
+    <string name="no_matching_plans">برنامه‌ای مطابق فیلترها نیست</string>
+    <string name="change_filters_message">فیلترها را تغییر دهید یا برنامه تازه‌ای بسازید.</string>
+    <string name="type">نوع</string>
+    <string name="status">وضعیت</string>
+    <string name="priority">اولویت</string>
+    <string name="all">همه</string>
+    <string name="study">مطالعه</string>
+    <string name="project">پروژه</string>
+    <string name="personal">شخصی</string>
+    <string name="active">فعال</string>
+    <string name="completed">تکمیل‌شده</string>
+    <string name="low">کم</string>
+    <string name="medium">متوسط</string>
+    <string name="high">زیاد</string>
+    <string name="sort_format">مرتب‌سازی: %1$s</string>
+    <string name="updated">آخرین ویرایش</string>
+    <string name="due_date">موعد</string>
+    <string name="title_sort">عنوان</string>
+    <string name="priority_sort">اولویت</string>
+    <string name="plan_deleted">برنامه حذف شد</string>
+    <string name="undo">بازگردانی</string>
+    <string name="title">عنوان</string>
+    <string name="description">توضیحات</string>
+    <string name="plan_type">نوع برنامه</string>
+    <string name="start_date_format">شروع: %1$s</string>
+    <string name="end_date_format">پایان: %1$s</string>
+    <string name="saving">در حال ذخیره…</string>
+    <string name="save_plan">ذخیره برنامه</string>
+    <string name="ok">تأیید</string>
+    <string name="cancel">انصراف</string>
+    <string name="title_required">وارد کردن عنوان الزامی است</string>
+    <string name="end_before_start">تاریخ پایان نمی‌تواند پیش از تاریخ شروع باشد</string>
+    <string name="plan_not_found">برنامه پیدا نشد</string>
+    <string name="unable_load_plan">بارگذاری برنامه ممکن نشد</string>
+    <string name="unable_save_plan">ذخیره برنامه ممکن نشد</string>
+    <string name="unable_load_dashboard">بارگذاری داشبورد ممکن نشد</string>
+    <string name="unable_load_plans">بارگذاری برنامه‌ها ممکن نشد</string>
+    <string name="unable_update_task">به‌روزرسانی کار ممکن نشد</string>
+    <string name="no_description">بدون توضیحات</string>
+    <string name="progress_complete">%1$s٪ تکمیل شده</string>
+    <string name="checklist">فهرست کارها</string>
+    <string name="new_task">کار جدید</string>
+    <string name="add">افزودن</string>
+    <string name="no_checklist_items">هنوز موردی در فهرست کارها نیست.</string>
+    <string name="due_format">موعد: %1$s</string>
+    <string name="study_topics">موضوعات مطالعه</string>
+    <string name="milestones">نقاط عطف</string>
+    <string name="goals">هدف‌ها</string>
+    <string name="retry">تلاش دوباره</string>
+    <string name="not_set">تنظیم نشده</string>
+    <string name="language">زبان</string>
+    <string name="english">English (انگلیسی)</string>
+    <string name="persian">فارسی</string>
+    <string name="persian_digits">ارقام فارسی</string>
+    <string name="persian_digits_description">هنگام فعال بودن فارسی، اعداد به شکل ۰۱۲۳ نمایش داده شوند.</string>
+    <string name="create_plan_content_description">ایجاد برنامه</string>
+    <string name="calendar_system">سامانه تقویم</string>
+    <string name="gregorian_calendar">میلادی</string>
+    <string name="jalali_calendar">هجری شمسی (جلالی)</string>
+    <string name="previous_month">ماه قبل</string>
+    <string name="next_month">ماه بعد</string>
+    <string name="calendar">تقویم</string>
+    <string name="search">جستجو</string>
+    <string name="search_plans">جستجو در عنوان، توضیحات یا برچسب‌ها</string>
+    <string name="no_search_results">برنامه‌ای پیدا نشد</string>
+    <string name="tags">برچسب‌ها</string>
+    <string name="tags_hint">با ویرگول جدا کنید؛ مانند: آزمون، سلامت</string>
+    <string name="due_on_selected_day">موارد سررسیدشده در روز انتخابی</string>
+    <string name="no_items_for_day">در این روز برنامه یا کاری سررسید نمی‌شود.</string>
+    <string name="task">کار</string>
+    <string name="unable_load_calendar">بارگذاری تقویم ممکن نشد.</string>
+    <string name="notifications">اعلان‌ها</string>
+    <string name="notifications_description">یادآوری مهلت برنامه‌ها و کارها</string>
+    <string name="remind_me_format">زمان یادآوری: %1$s</string>
+    <string name="at_due_time">هنگام سررسید</string>
+    <string name="fifteen_minutes_before">۱۵ دقیقه قبل</string>
+    <string name="one_hour_before">۱ ساعت قبل</string>
+    <string name="one_day_before">۱ روز قبل</string>
+    <string name="three_days_before">۳ روز قبل</string>
+    <string-array name="weekdays_gregorian">
+        <item>د</item>
+        <item>س</item>
+        <item>چ</item>
+        <item>پ</item>
+        <item>ج</item>
+        <item>ش</item>
+        <item>ی</item>
+    </string-array>
+    <string-array name="weekdays_jalali">
+        <item>ش</item>
+        <item>ی</item>
+        <item>د</item>
+        <item>س</item>
+        <item>چ</item>
+        <item>پ</item>
+        <item>ج</item>
+    </string-array>
+    <string name="insights">بینش‌ها</string>
+    <string name="week">هفته</string>
+    <string name="month">ماه</string>
+    <string name="two_months">۲ ماه</string>
+    <string name="three_months">۳ ماه</string>
+    <string name="year">سال</string>
+    <string name="progress_insights">پیشرفت و آمار</string>
+    <string name="goal_definition">هدف تکرارشونده</string>
+    <string name="target_amount">مقدار هدف</string>
+    <string name="unit_label">واحد (مورد، جلسه، صفحه و…)</string>
+    <string name="daily">روزانه</string>
+    <string name="weekly">هفتگی</string>
+    <string name="monthly">ماهانه</string>
+    <string name="save_goal">ذخیره هدف</string>
+    <string name="log_today">ثبت عملکرد امروز</string>
+    <string name="actual_done">مقدار انجام‌شده</string>
+    <string name="save_log">ذخیره گزارش</string>
+    <string name="this_month">این ماه</string>
+    <string name="target_completion">%1$s٪ از هدف</string>
+    <string name="met_days_summary">در %1$s روز از %2$s روز هدف محقق شد</string>
+    <string name="streak_summary">روند فعلی: %1$s · طولانی‌ترین: %2$s</string>
+    <string name="trend_up">↑ %1$s٪ نسبت به دوره قبل</string>
+    <string name="trend_down">↓ %1$s٪ نسبت به دوره قبل</string>
+    <string name="onboarding_language_title">زبان خود را انتخاب کنید</string>
+    <string name="onboarding_language_body">بعداً می‌توانید این گزینه را از تنظیمات تغییر دهید.</string>
+    <string name="onboarding_calendar_title">تقویم خود را انتخاب کنید</string>
+    <string name="onboarding_calendar_body">تاریخ‌ها همیشه با یک قالب داخلی ثابت و امن ذخیره می‌شوند.</string>
+    <string name="onboarding_theme_title">ظاهر برنامه را انتخاب کنید</string>
+    <string name="onboarding_theme_body">از تنظیمات سیستم استفاده کنید یا یک پوسته ثابت برگزینید.</string>
+    <string name="theme">پوسته</string>
+    <string name="theme_system">پیش‌فرض سیستم</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تیره</string>
+    <string name="next">بعدی</string>
+    <string name="get_started">شروع کنید</string>
+    <string name="empty_plans_illustration">تصویر برنامه‌ریز خالی</string>
+    <string name="empty_logs_title">هنوز پیشرفتی ثبت نشده است</string>
+    <string name="empty_logs_message">یک هدف تعریف کنید و پیشرفت امروز را ثبت کنید تا گزارش‌ها ساخته شوند.</string>
+    <string name="tools">ابزارها</string>
+    <string name="focus">تمرکز</string>
+    <string name="habits">عادت‌ها</string>
+    <string name="kanban">کانبان</string>
+    <string name="more_tools">بیشتر</string>
+    <string name="plan_id">شناسه برنامه</string>
+    <string name="start_pomodoro">شروع تمرکز ۲۵ دقیقه‌ای</string>
+    <string name="stop">توقف</string>
+    <string name="exam_countdown_hint">برای برنامه‌های درسی، تاریخ سررسید به‌عنوان شمارش معکوس آزمون استفاده می‌شود. نشست‌های تمرکز به‌صورت محلی ذخیره می‌شوند.</string>
+    <string name="habit_title">عنوان عادت</string>
+    <string name="add_habit">افزودن عادت</string>
+    <string name="daily_streak_hint">ثبت روزانه در محاسبه روند فعلی و طولانی‌ترین روند استفاده می‌شود.</string>
+    <string name="card_title">عنوان کارت</string>
+    <string name="long_press_to_move">برای انتقال به ستون بعدی لمس طولانی کنید</string>
+    <string name="backup_restore">پشتیبان‌گیری و بازیابی محلی</string>
+    <string name="export_json">خروجی JSON</string>
+    <string name="import_json">ورود JSON</string>
+    <string name="templates">قالب‌های برنامه‌ریزی</string>
+    <string name="template_name">نام قالب</string>
+    <string name="save_template">ذخیره قالب</string>
+    <string name="archive_plan">بایگانی برنامه انتخاب‌شده</string>
+    <string name="phase8_more_description">برنامه‌های تو در تو، تکرار، فیلتر برچسب، گانت، تعطیلات، قفل برنامه، رنگ‌بندی و تنظیمات دسترس‌پذیری در ماژول‌های فاز ۸ پیاده‌سازی شده‌اند.</string>
+    <string name="widget_today_title">امروز در پلنورا</string>
+    <string name="widget_refresh_hint">برای تازه‌سازی کارها و مهلت‌های امروز، پلنورا را باز کنید.</string>
+    <string name="appearance_accessibility">ظاهر و دسترس‌پذیری</string>
+    <string name="font_size">اندازه قلم</string>
+    <string name="high_contrast">کنتراست بالا</string>
+    <string name="high_contrast_description">برای خوانایی بهتر، کنتراست عناصر را افزایش می‌دهد.</string>
+    <string name="app_lock">قفل برنامه</string>
+    <string name="pin">رمز عددی</string>
+    <string name="enable_lock">فعال‌سازی قفل</string>
+    <string name="disable_lock">غیرفعال‌سازی قفل</string>
+    <string name="urgent">فوری</string>
+    <string name="unable_load_insights">بارگذاری بینش‌ها ممکن نشد.</string>
+</resources>
